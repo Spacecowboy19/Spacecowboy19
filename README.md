@@ -34,10 +34,6 @@
   <img src="./assets/metrics.svg" width="100%"/>
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Spacecowboy19&theme=tokyonight&hide_border=true"/>
-</div>
-
 ## 🐍 Contribution Snake
 
 <div align="center">

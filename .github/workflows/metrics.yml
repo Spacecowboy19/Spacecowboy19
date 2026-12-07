@@ -16,7 +16,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Spacecowboy19
@@ -35,12 +35,28 @@ jobs:
           plugin_languages_colors: github
           # achievements (trophy wall replacement)
           plugin_achievements: yes
-          plugin_achievements_threshold: C
+          plugin_achievements_threshold: X
           plugin_achievements_secrets: no
           plugin_achievements_display: compact
           plugin_achievements_limit: 0
-          # recent activity (activity graph replacement)
+          # recent activity
           plugin_activity: yes
           plugin_activity_limit: 5
-          plugin_activity_days: 14
+          plugin_activity_days: 7
           plugin_activity_filter: all
+          # dark theme overrides to match the Matrix header
+          extras_css: |
+            svg { background: #0d1117; border-radius: 12px; padding: 12px; color: #c9d1d9; }
+            h1, h2, h3 { color: #00ff41; }
+            h1 svg, h2 svg, h3 svg { fill: #00ff41; }
+            .field svg { fill: #8b949e; }
+            small, footer, .activity .details { color: #8b949e; }
+            .activity .issue { color: #58a6ff; }
+            h2 { border-bottom: 1px solid #21262d; }
+            :root {
+              --color-calendar-graph-day-bg: #161b22;
+              --color-calendar-graph-day-L1-bg: #0e4429;
+              --color-calendar-graph-day-L2-bg: #006d32;
+              --color-calendar-graph-day-L3-bg: #26a641;
+              --color-calendar-graph-day-L4-bg: #39d353;
+            }
