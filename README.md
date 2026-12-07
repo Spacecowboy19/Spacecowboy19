@@ -34,6 +34,18 @@
   <img src="./assets/metrics.svg" width="100%"/>
 </div>
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Spacecowboy19&theme=matrix&no-frame=true&row=1&column=7&margin-w=8"/>
+</div>
+
+## 📈 Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Spacecowboy19&bg_color=0d1117&color=39d353&line=00ff41&point=8affac&area=true&area_color=006d32&hide_border=true"/>
+</div>
+
 ## 🐍 Contribution Snake
 
 <div align="center">
