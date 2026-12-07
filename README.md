@@ -31,24 +31,17 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Spacecowboy19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Spacecowboy19&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
+</div>
+
+<div align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Spacecowboy19&theme=tokyonight&hide_border=true"/>
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Spacecowboy19&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</div>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Spacecowboy19&theme=tokyo-night&hide_border=true"/>
 </div>
 
 ## 🐍 Contribution Snake
@@ -62,5 +55,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0a,100:00ff41&height=3"/>
+  <img src="./assets/footer.svg" width="100%"/>
 </div>
