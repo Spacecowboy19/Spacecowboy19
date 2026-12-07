@@ -31,13 +31,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
-</div>
-
-<div align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
+  <img src="./assets/metrics.svg" width="100%"/>
 </div>
 
 <div align="center">
