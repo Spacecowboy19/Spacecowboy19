@@ -29,7 +29,11 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="./assets/metrics.svg" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats.dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats.light.svg"/>
+    <img src="./assets/stats.light.svg" width="100%" alt="GitHub Stats"/>
+  </picture>
 </div>
 
 ## 🐍 Contribution Snake
