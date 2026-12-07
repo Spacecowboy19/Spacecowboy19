@@ -66,7 +66,7 @@ def fetch():
 
 
 def render(t, user):
-    W, H, PAD = 800, 392, 24
+    W, H, PAD = 800, 352, 24
     FONT = "Courier New, monospace"
     e = html.escape
 
@@ -103,11 +103,6 @@ def render(t, user):
     )
     out.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="12" fill="{t["bg"]}" stroke="{t["border"]}"/>')
 
-    # header
-    out.append(f'<text x="{PAD}" y="{PAD+18}" font-size="18" font-weight="bold" fill="{t["accent"]}">&#9618; GITHUB STATS</text>')
-    out.append(f'<text x="{W-PAD}" y="{PAD+18}" font-size="12" fill="{t["dim"]}" text-anchor="end">@{e(LOGIN)}</text>')
-    out.append(f'<line x1="{PAD}" y1="{PAD+30}" x2="{W-PAD}" y2="{PAD+30}" stroke="{t["border"]}"/>')
-
     # numbers row
     stats = [
         ("REPOSITORIES", f"{repos['totalCount']:,}"),
@@ -118,12 +113,12 @@ def render(t, user):
     cell_w = (W - 2 * PAD) / 4
     for i, (label, value) in enumerate(stats):
         x = PAD + i * cell_w
-        out.append(f'<text x="{x}" y="112" font-size="26" font-weight="bold" fill="{t["accent"]}">{value}</text>')
-        out.append(f'<text x="{x}" y="132" font-size="10" letter-spacing="1.5" fill="{t["dim"]}">{label}</text>')
+        out.append(f'<text x="{x}" y="72" font-size="26" font-weight="bold" fill="{t["accent"]}">{value}</text>')
+        out.append(f'<text x="{x}" y="92" font-size="10" letter-spacing="1.5" fill="{t["dim"]}">{label}</text>')
 
     # languages
-    out.append(f'<text x="{PAD}" y="172" font-size="11" letter-spacing="2" fill="{t["dim"]}">TOP LANGUAGES</text>')
-    bar_y, bar_h, bar_w = 182, 10, W - 2 * PAD
+    out.append(f'<text x="{PAD}" y="132" font-size="11" letter-spacing="2" fill="{t["dim"]}">TOP LANGUAGES</text>')
+    bar_y, bar_h, bar_w = 142, 10, W - 2 * PAD
     out.append(f'<clipPath id="barclip"><rect x="{PAD}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/></clipPath>')
     out.append(f'<g clip-path="url(#barclip)"><rect x="{PAD}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="{t["faint"]}"/>')
     bx = PAD
@@ -136,15 +131,15 @@ def render(t, user):
     for name, (size, color) in top_langs:
         pct = size / lang_total * 100
         label = f"{name} {pct:.1f}%"
-        out.append(f'<circle cx="{lx+5}" cy="209" r="4.5" fill="{color}"/>')
-        out.append(f'<text x="{lx+14}" y="213" font-size="11" fill="{t["text"]}">{e(label)}</text>')
+        out.append(f'<circle cx="{lx+5}" cy="169" r="4.5" fill="{color}"/>')
+        out.append(f'<text x="{lx+14}" y="173" font-size="11" fill="{t["text"]}">{e(label)}</text>')
         lx += 14 + len(label) * 7 + 22
 
     # contribution heatmap
-    out.append(f'<text x="{PAD}" y="252" font-size="11" letter-spacing="2" fill="{t["dim"]}">CONTRIBUTIONS — LAST YEAR</text>')
-    out.append(f'<text x="{W-PAD}" y="252" font-size="11" fill="{t["dim"]}" text-anchor="end">{total_contrib:,} total</text>')
+    out.append(f'<text x="{PAD}" y="212" font-size="11" letter-spacing="2" fill="{t["dim"]}">CONTRIBUTIONS — LAST YEAR</text>')
+    out.append(f'<text x="{W-PAD}" y="212" font-size="11" fill="{t["dim"]}" text-anchor="end">{total_contrib:,} total</text>')
 
-    x0, y0, cell, gap = PAD + 28, 274, 10, 3
+    x0, y0, cell, gap = PAD + 28, 234, 10, 3
     step = cell + gap
     for i, day_name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
         out.append(f'<text x="{PAD}" y="{y0 + i * step + 9}" font-size="9" fill="{t["dim"]}">{day_name}</text>')
