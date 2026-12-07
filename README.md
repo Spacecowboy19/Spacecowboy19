@@ -23,7 +23,17 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark&perline=6"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,linux,docker,vscode&theme=dark&perline=6"/>
+</div>
+
+## 📌 Featured Projects
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects.dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects.light.svg"/>
+    <img src="./assets/projects.light.svg" width="100%" alt="Featured Projects"/>
+  </picture>
 </div>
 
 ## 📊 GitHub Stats
