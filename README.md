@@ -36,7 +36,7 @@
   </picture>
 </div>
 
-## 🐍 Contribution Snake
+## 🐍 Matrix Snake
 
 <div align="center">
   <picture>
