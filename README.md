@@ -15,7 +15,6 @@
 ## `$ whoami`
 
 ```bash
-$ whoami
 Space Cowboy (太空牛牛)
 
 $ cat ~/skills.txt
