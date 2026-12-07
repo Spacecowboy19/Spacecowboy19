@@ -12,29 +12,34 @@
   <img src="https://img.shields.io/github/stars/Spacecowboy19?style=for-the-badge&logo=github&label=STARS&color=gold"/>
 </div>
 
-<br/>
+## `$ whoami`
 
-## 🚀 About Me
+```bash
+$ whoami
+Space Cowboy (太空牛牛)
 
-- 🤠 I'm **Space Cowboy** (太空牛牛)
-- 🐍 I code in **Python** and **C++**
-- 🌌 Riding through the galaxy of code
-- 🌱 Always learning, always building
-- ⚡ Fun fact: cows jump higher in zero gravity
+$ cat ~/skills.txt
+Python, C++
 
-## 🛠️ Tech Stack
+$ cat ~/mission.log
+[OK] riding through the galaxy of code
+[OK] always learning, always building
+[INFO] fun fact: cows jump higher in zero gravity
+```
+
+## `$ ls ~/skills`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark&perline=6"/>
 </div>
 
-## 📊 GitHub Stats
+## `$ gh metrics`
 
 <div align="center">
   <img src="./assets/metrics.svg" width="100%"/>
 </div>
 
-## 🐍 Contribution Snake
+## `$ ./snake --eat-contributions`
 
 <div align="center">
   <picture>

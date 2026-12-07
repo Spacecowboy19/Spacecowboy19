@@ -31,8 +31,12 @@
       <stop offset="0" stop-color="#000" stop-opacity="0.8"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="14"/>
+    </clipPath>
   </defs>
 
+  <g clip-path="url(#frame)">
   <rect width="1200" height="300" fill="#0a0f0a"/>
 
   <!-- Matrix rain -->
@@ -77,4 +81,8 @@
   <!-- CRT scanlines + vignette -->
   <rect width="1200" height="300" fill="url(#scan)"/>
   <rect width="1200" height="300" fill="url(#vig)"/>
+  </g>
+
+  <!-- rounded border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#00ff41" stroke-opacity="0.35"/>
 </svg>
