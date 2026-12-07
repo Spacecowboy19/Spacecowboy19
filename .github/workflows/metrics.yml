@@ -22,7 +22,7 @@ jobs:
           user: Spacecowboy19
           filename: assets/metrics.svg
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header
           config_timezone: Asia/Shanghai
           # 3D isometric contribution calendar
           plugin_isocalendar: yes
