@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Space%20Cowboy&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=%E5%A4%AA%E7%A9%BA%E7%89%9B%E7%89%9B&descAlignY=55&descSize=24"/>
+  <img src="./assets/header.svg" width="100%" alt="Space Cowboy"/>
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I%27m+Space+Cowboy;Python+%26+C%2B%2B+Developer;Exploring+the+code+universe+%F0%9F%9A%80;Ride+the+stars+%E2%9C%A8" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I%27m+Space+Cowboy;Python+%26+C%2B%2B+Developer;Exploring+the+code+universe+%F0%9F%9A%80;Ride+the+stars+%E2%9C%A8" alt="Typing SVG"/></a>
 </div>
 
 <div align="center">
@@ -62,5 +62,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0a,100:00ff41&height=3"/>
 </div>
