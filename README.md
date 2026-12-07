@@ -7,9 +7,9 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Spacecowboy19&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
-  <a href="https://github.com/Spacecowboy19?tab=followers"><img src="https://img.shields.io/github/followers/Spacecowboy19?style=for-the-badge&logo=github&label=FOLLOWERS&color=70A5FD"/></a>
-  <img src="https://img.shields.io/github/stars/Spacecowboy19?style=for-the-badge&logo=github&label=STARS&color=gold"/>
+  <img src="https://komarev.com/ghpvc/?username=Spacecowboy19&style=for-the-badge&color=00b140&label=PROFILE+VIEWS"/>
+  <a href="https://github.com/Spacecowboy19?tab=followers"><img src="https://img.shields.io/github/followers/Spacecowboy19?style=for-the-badge&logo=github&label=FOLLOWERS&color=00b140&labelColor=1a1a1a"/></a>
+  <img src="https://img.shields.io/github/stars/Spacecowboy19?style=for-the-badge&logo=github&label=STARS&color=00b140&labelColor=1a1a1a"/>
 </div>
 
 ## 🚀 About Me

@@ -32,7 +32,7 @@
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="frame">
-      <rect width="1200" height="300" rx="14"/>
+      <rect width="1200" height="300" rx="12"/>
     </clipPath>
   </defs>
 
@@ -81,5 +81,5 @@
   </g>
 
   <!-- rounded border -->
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#00ff41" stroke-opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="12" fill="none" stroke="#00ff41" stroke-opacity="0.35"/>
 </svg>
