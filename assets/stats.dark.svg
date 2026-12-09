@@ -221,6 +221,7 @@
 <polygon points="466.5,356.5 473.5,360.0 466.5,363.5 459.5,360.0" fill="#161b22"/>
 <polygon points="452.5,356.5 459.5,360.0 452.5,363.5 445.5,360.0" fill="#161b22"/>
 <polygon points="438.5,356.5 445.5,360.0 438.5,363.5 431.5,360.0" fill="#161b22"/>
+<polygon points="487.5,360.0 494.5,363.5 487.5,367.0 480.5,363.5" fill="#161b22"/>
 <polygon points="473.5,360.0 480.5,363.5 473.5,367.0 466.5,363.5" fill="#161b22"/>
 <polygon points="459.5,360.0 466.5,363.5 459.5,367.0 452.5,363.5" fill="#161b22"/>
 <polygon points="445.5,360.0 452.5,363.5 445.5,367.0 438.5,363.5" fill="#161b22"/>
@@ -229,6 +230,6 @@
 <polygon points="466.5,346.1980500862932 473.5,349.6980500862932 466.5,353.1980500862932 459.5,349.6980500862932" fill="#0e4429"/>
 <polygon points="452.5,363.5 459.5,367.0 452.5,370.5 445.5,367.0" fill="#161b22"/>
 <polygon points="459.5,367.0 466.5,370.5 459.5,374.0 452.5,370.5" fill="#161b22"/>
-<text x="400.0" y="410" font-size="11" font-style="italic" fill="#7d8590" text-anchor="middle">&#8220;Make it work, make it right, make it fast.&#8221; — Kent Beck</text>
-<text x="776" y="426" font-size="9" fill="#7d8590" text-anchor="end">updated 2026-12-08</text>
+<text x="400.0" y="410" font-size="11" font-style="italic" fill="#7d8590" text-anchor="middle">&#8220;Simplicity is the soul of efficiency.&#8221; — Austin Freeman</text>
+<text x="776" y="426" font-size="9" fill="#7d8590" text-anchor="end">updated 2026-12-09</text>
 </svg>
