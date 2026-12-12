@@ -234,6 +234,7 @@
 <polygon points="452.5,363.5 459.5,367.0 452.5,370.5 445.5,367.0" fill="#ebedf0"/>
 <polygon points="473.5,367.0 480.5,370.5 473.5,374.0 466.5,370.5" fill="#ebedf0"/>
 <polygon points="459.5,367.0 466.5,370.5 459.5,374.0 452.5,370.5" fill="#ebedf0"/>
-<text x="400.0" y="410" font-size="11" font-style="italic" fill="#656d76" text-anchor="middle">&#8220;Programs must be written for people to read, and only incidentally for machines to execute.&#8221; — Harold Abelson</text>
-<text x="776" y="426" font-size="9" fill="#656d76" text-anchor="end">updated 2026-12-11</text>
+<polygon points="466.5,370.5 473.5,374.0 466.5,377.5 459.5,374.0" fill="#ebedf0"/>
+<text x="400.0" y="410" font-size="11" font-style="italic" fill="#656d76" text-anchor="middle">&#8220;The best error message is the one that never shows up.&#8221; — Thomas Fuchs</text>
+<text x="776" y="426" font-size="9" fill="#656d76" text-anchor="end">updated 2026-12-12</text>
 </svg>
