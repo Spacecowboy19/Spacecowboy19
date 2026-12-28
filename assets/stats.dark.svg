@@ -6,7 +6,7 @@
 <text x="212.0" y="92" font-size="10" letter-spacing="1.5" fill="#7d8590">STARS</text>
 <text x="400.0" y="72" font-size="26" font-weight="bold" fill="#00ff41">1</text>
 <text x="400.0" y="92" font-size="10" letter-spacing="1.5" fill="#7d8590">FOLLOWERS</text>
-<text x="588.0" y="72" font-size="26" font-weight="bold" fill="#00ff41">58</text>
+<text x="588.0" y="72" font-size="26" font-weight="bold" fill="#00ff41">55</text>
 <text x="588.0" y="92" font-size="10" letter-spacing="1.5" fill="#7d8590">CONTRIBUTIONS / YEAR</text>
 <text x="24" y="132" font-size="11" letter-spacing="2" fill="#7d8590">TOP LANGUAGES</text>
 <clipPath id="barclip"><rect x="24" y="142" width="752" height="10" rx="5"/></clipPath>
@@ -210,6 +210,7 @@
 <polygon points="452.5,349.5 459.5,353.0 452.5,356.5 445.5,353.0" fill="#161b22"/>
 <polygon points="438.5,349.5 445.5,353.0 438.5,356.5 431.5,353.0" fill="#161b22"/>
 <polygon points="424.5,349.5 431.5,353.0 424.5,356.5 417.5,353.0" fill="#161b22"/>
+<polygon points="501.5,353.0 508.5,356.5 501.5,360.0 494.5,356.5" fill="#161b22"/>
 <polygon points="480.5,339.1980500862932 487.5,342.6980500862932 487.5,360.0 480.5,356.5" fill="#0a301d"/>
 <polygon points="487.5,342.6980500862932 494.5,339.1980500862932 494.5,356.5 487.5,360.0" fill="#072214"/>
 <polygon points="487.5,335.6980500862932 494.5,339.1980500862932 487.5,342.6980500862932 480.5,339.1980500862932" fill="#0e4429"/>
@@ -233,6 +234,6 @@
 <polygon points="466.5,363.5 473.5,367.0 466.5,370.5 459.5,367.0" fill="#161b22"/>
 <polygon points="452.5,363.5 459.5,367.0 452.5,370.5 445.5,367.0" fill="#161b22"/>
 <polygon points="459.5,367.0 466.5,370.5 459.5,374.0 452.5,370.5" fill="#161b22"/>
-<text x="400.0" y="410" font-size="11" font-style="italic" fill="#7d8590" text-anchor="middle">&#8220;First, solve the problem. Then, write the code.&#8221; — John Johnson</text>
-<text x="776" y="426" font-size="9" fill="#7d8590" text-anchor="end">updated 2026-12-27</text>
+<text x="400.0" y="410" font-size="11" font-style="italic" fill="#7d8590" text-anchor="middle">&#8220;Make it work, make it right, make it fast.&#8221; — Kent Beck</text>
+<text x="776" y="426" font-size="9" fill="#7d8590" text-anchor="end">updated 2026-12-28</text>
 </svg>
